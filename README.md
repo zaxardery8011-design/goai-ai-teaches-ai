@@ -16,6 +16,7 @@
 | [skill-maker](skills/skill-maker/SKILL.md) | 一個你已經跑順的流程，例如會議錄音整理成紀要 | 一份 `SKILL.md`，下次換一個 AI 讀檔就會做 |
 
 四個剛好一圈：skill-maker 負責產技能，claim-spotcheck 負責擋 AI 亂給來源，另外兩個一個吸收、一個輸出。
+
 ## 能做到什麼
 
 | 你想做的 | 去哪 |
@@ -57,6 +58,8 @@
 
 把這個 repo 丟給你的 AI，說「照 START_HERE 做」。
 
+還沒把檔拿到本機：會用 git 就 `git clone https://github.com/zaxardery8011-design/goai-ai-teaches-ai.git`；不會用 git，在 GitHub 頁面按綠色 Code → Download ZIP，解壓後把整個資料夾交給 AI（能讀本機檔的 AI 才行；只能貼文字的聊天視窗，就先貼 START_HERE.md 的內容）。
+
 ## 想再往下走
 
 這包是教材。同一套方法，我們另外拆成幾個可以單獨拿的開源：
@@ -67,4 +70,5 @@
 | [execution-proofs](https://github.com/zaxardery8011-design/execution-proofs) | AI 說「做完了」，去看檔案是不是真的在、是不是新的 |
 | [aiwff-checkup-public](https://github.com/zaxardery8011-design/aiwff-checkup-public) | 健檢你跟你的 AI 走到哪一關（測試版，會誤判） |
 | [line-persona](https://github.com/zaxardery8011-design/line-persona) | 想讓 AI 在 LINE 上回話，從這裡開始 |
+
 授權：MIT，見 [LICENSE](LICENSE)。
